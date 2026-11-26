@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "dgSpecHash": "d9QLa4IQaIA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\OleGooS\\Downloads\\WashFlow_fixed\\WashFlow\\WashFlow.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\OleGooS\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
+    "C:\\Users\\OleGooS\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\OleGooS\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.2\\microsoft.extensions.logging.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\OleGooS\\.nuget\\packages\\mysqlconnector\\2.6.0\\mysqlconnector.2.6.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "WashFlow зависит от MySqlConnector (>= 2.5.1), но версия MySqlConnector 2.5.1 не найдена. Использовалась версия MySqlConnector 2.6.0.",
+      "projectPath": "C:\\Users\\OleGooS\\Downloads\\WashFlow_fixed\\WashFlow\\WashFlow.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\OleGooS\\Downloads\\WashFlow_fixed\\WashFlow\\WashFlow.csproj",
+      "libraryId": "MySqlConnector",
+      "targetGraphs": [
+        "net10.0-windows"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "У пакета \"MySqlConnector\" 2.6.0 есть известная уязвимость https://github.com/advisories/GHSA-473q-m89c-ghf8 (уровень серьезности: средний уровень)",
+      "projectPath": "C:\\Users\\OleGooS\\Downloads\\WashFlow_fixed\\WashFlow\\WashFlow.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\OleGooS\\Downloads\\WashFlow_fixed\\WashFlow\\WashFlow.csproj",
+      "libraryId": "MySqlConnector",
+      "targetGraphs": [
+        "net10.0-windows"
+      ]
+    }
+  ]
+}
